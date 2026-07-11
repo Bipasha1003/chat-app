@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "chat-frontend",
+    "slug": "chat-frontend",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.bipasha.chatapp",
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "ios": {
+      "bundleIdentifier": "com.bipasha.chatapp"
+    }
+    
+  }
+}
